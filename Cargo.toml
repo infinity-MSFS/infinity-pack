@@ -1,0 +1,22 @@
+[package]
+name = "infinity-pack"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.93"
+description = "Pack multiple bounded floats into one f64 that survives MSFS L:var round trips"
+license = "MIT"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+cast_possible_truncation = "allow"
+cast_precision_loss = "allow"
+cast_sign_loss = "allow"
+float_cmp = "allow"
+neg_cmp_op_on_partial_ord = "allow"
+module_name_repetitions = "allow"
